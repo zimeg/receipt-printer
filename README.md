@@ -9,7 +9,7 @@ Works on my Mac with [this USB POS Printer with 58mm Thermal Paper Rolls](https:
 ## Setting up
 1. Set the printer as your default printer in System Preferences.
 
-2. Clone the repo `git clone https://github.com/e-zim/receipt-printer`.
+2. Clone the repo `git clone https://github.com/zimeg/receipt-printer`.
 
 3. `cd receipt-printer` then install dependencies with `yarn`.
 
